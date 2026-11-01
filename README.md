@@ -1,3 +1,9 @@
+> **Archived.** This project is superseded by
+> [prefix-adder-alu-sky130](https://github.com/vikyathhj-ui/prefix-adder-alu-sky130). Its STA work, with
+> per-corner critical paths of a signed-off SKY130 design, a timing fix and its measured effect, is
+> in [`docs/STA_REPORT.md`](https://github.com/vikyathhj-ui/prefix-adder-alu-sky130/blob/main/docs/STA_REPORT.md).
+> The original content below is kept unchanged for reference.
+
 
 # Complete VLSI STA & Timing Closure Project (SKY130 + OpenLane)
 
